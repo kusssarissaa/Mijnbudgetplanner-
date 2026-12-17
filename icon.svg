@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#f3e7df"/>
+<path d="M256 82c-57 0-103 46-103 103 0 76 103 180 103 180s103-104 103-180c0-57-46-103-103-103z" fill="#718a70"/>
+<circle cx="256" cy="185" r="53" fill="#fff"/>
+<path d="M215 260h82v91h-82z" rx="12" fill="#718a70"/>
+<path d="M190 369h132" stroke="#403832" stroke-width="18" stroke-linecap="round"/>
+<text x="256" y="454" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#403832">€</text>
+</svg>

@@ -1,0 +1,5 @@
+Mijn Budgetplanner 2027
+
+Upload alle bestanden in deze map naar de hoofdmap van je nieuwe GitHub-repository. Het startbestand moet index.html heten. Schakel daarna GitHub Pages in via Settings > Pages > Deploy from a branch > main > /(root).
+
+Budgetgegevens worden lokaal in de browser opgeslagen. Ze worden niet automatisch online gesynchroniseerd. Maak regelmatig een reservekopie via de knop in de planner.

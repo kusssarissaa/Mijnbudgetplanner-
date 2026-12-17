@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Mijn Budgetplanner 2027",
+  "short_name": "Mijn Budget",
+  "description": "Jouw geld, jouw potjes. Kleine stapjes tellen ook!",
+  "lang": "nl-NL",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf7f3",
+  "theme_color": "#f3e7df",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
